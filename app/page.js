@@ -99,7 +99,7 @@ export default function Home() {
             </h1>
             <div className="text-2xl sm:text-3xl font-semibold text-gray-700 flex items-center justify-center gap-3">
               <span className="text-3xl">🎾</span>
-              <span>Paddle Tournament</span>
+              <span>Padel Tournament</span>
               <span className="text-3xl">🎾</span>
             </div>
           </div>
@@ -116,7 +116,7 @@ export default function Home() {
           </div>
 
           <div className="space-y-4 text-lg text-gray-600">
-            <p className="text-xl">Join us for an Americano-style paddle tournament</p>
+            <p className="text-xl">Join us for an Americano-style padel tournament</p>
 
             {/* RSVP Call to Action */}
             <div className="pt-4 border-t border-gray-200 mt-6">
@@ -450,7 +450,7 @@ export default function Home() {
                   {formData.wantsToPlay === 'yes' && (
                     <div className="bg-gradient-to-br from-blue-50 to-green-50 p-6 rounded-xl border border-paddle-blue/20">
                       <label htmlFor="skillLevel" className="block text-sm font-semibold text-gray-700 mb-4">
-                        What's your paddle skill level? (1-10)
+                        What's your padel skill level? (1-10)
                       </label>
                       <div className="space-y-4">
                         <div className="relative pt-1">

@@ -125,7 +125,7 @@ export default function AdminPage() {
         <div className="mb-8 flex justify-between items-center">
           <div>
             <h1 className="text-4xl font-bold text-gray-800 mb-2">RSVP Admin Dashboard</h1>
-            <p className="text-gray-600">Paddle Tournament - January 10th, 2026</p>
+            <p className="text-gray-600">Padel Tournament - January 10th, 2026</p>
           </div>
           <button
             onClick={handleLogout}
